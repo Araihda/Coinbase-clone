@@ -7,9 +7,9 @@ const navLinks = [
   { label: "Cryptocurrencies", to: "/cryptocurrencies" },
   { label: "Individuals", hasDropdown: "individuals" },
   { label: "Businesses", hasDropdown: "businesses" },
-  { label: "Institutions", to: "/institutions" },
-  { label: "Developers", to: "/developers" },
-  { label: "Company", to: "/company" },
+  { label: "Institutions", to: "#" },
+  { label: "Developers", to: "#" },
+  { label: "Company", to: "#" },
 ];
 
 export default function Navbar() {
